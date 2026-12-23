@@ -24,17 +24,14 @@ let juegoTerminado = false;
 // MÚSICA
 // ========================================
 
-const musicaInicio = new Audio("./audio/musica 1.mp3");
-const musicaCompetencia = new Audio("./audio/musica 2.mp3");
+const musicaInicio = new Audio("./audio/musica%201.mp3");
+const musicaCompetencia = new Audio("./audio/musica%202.mp3");
 
 musicaInicio.loop = true;
 musicaCompetencia.loop = true;
 
 musicaInicio.volume = 0.25;
 musicaCompetencia.volume = 0.20;
-
-musicaInicio.preload = "auto";
-musicaCompetencia.preload = "auto";
 
 function cambiarMusica(tipo) {
     musicaInicio.pause();
